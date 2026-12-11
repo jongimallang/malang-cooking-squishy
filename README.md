@@ -12,6 +12,9 @@
 - 코너마다 미션 3가지(모두 15개) → 다 채우면 브런치 파티 완성
 - `📸 놀이판 사진 저장`(1280×1280) · BGM 60.000초 원형 루프
 
+- 라이브: **https://jongimallang.github.io/malang-cooking-squishy/** (저장소 `jongimallang/malang-cooking-squishy`, `main`·`gh-pages` 같은 커밋)
+- 블로그: https://blog.naver.com/ultralove486/224512253873
+
 만든 곳: 종이말랑 (https://blog.naver.com/ultralove486)
 
 ## 다시 만들기
