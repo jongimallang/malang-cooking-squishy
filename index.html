@@ -468,7 +468,7 @@
     opacity:0;transition:opacity .24s,transform .24s;pointer-events:none;
     max-width:92vw;overflow:hidden;text-overflow:ellipsis;z-index:60}
   .toast.show{opacity:1;transform:translate(-50%,0)}
-  .sheetBack{position:fixed;inset:0;background:rgba(60,40,55,.42);z-index:70;
+  .sheetBack{position:fixed;inset:0;background:rgba(60,40,55,.42);z-index:97;
     display:none;align-items:flex-end;justify-content:center;padding:0 0 env(safe-area-inset-bottom)}
   .sheetBack.on{display:flex}
   .sheet{width:100%;max-width:460px;background:#FFFAFB;border-radius:22px 22px 0 0;
@@ -529,7 +529,7 @@
   }
   /* ---------------- Google Analytics 안내 ---------------- */
   .gaNote{
-    grid-column:1/-1;flex:0 0 auto;margin:0;
+    position:relative;z-index:96;grid-column:1/-1;flex:0 0 auto;margin:0;
     text-align:center;font-size:10.5px;line-height:1.25;
     color:#A697A0;letter-spacing:-.01em;padding:2px 4px 0;
     word-break:keep-all;-webkit-user-select:none;user-select:none;
